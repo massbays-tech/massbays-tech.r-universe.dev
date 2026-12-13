@@ -10,5 +10,9 @@
   {
     "package": "AquaSensR", 
     "url": "https://github.com/massbays-tech/AquaSensR"
+  },
+  {
+    "package": "wqformat",
+    "url": "https://github.com/massbays-tech/wqformat"
   }
 ]
