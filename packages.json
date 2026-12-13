@@ -4,6 +4,10 @@
     "url": "https://github.com/massbays-tech/MassWateR"
   },
   {
+    "package": "MassWateRdash",
+    "url": "https://github.com/massbays-tech/MassWateRdash"
+  },
+  {
     "package": "AquaSensR", 
     "url": "https://github.com/massbays-tech/AquaSensR"
   }
